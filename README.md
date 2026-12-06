@@ -8,6 +8,10 @@ model's general quality.
 **Status:** data pipeline, LoRA training and evaluation are done. Results, with 95% confidence
 intervals and figures, are in [results/eval/report.md](results/eval/report.md).
 
+**Model:** the LoRA adapter is on Hugging Face at
+[unlightedjoe/deadpan-qwen3-4b-lora](https://huggingface.co/unlightedjoe/deadpan-qwen3-4b-lora),
+with usage code, training details, evaluation results and limitations.
+
 ## Research question
 
 Can LoRA make a small local LLM consistently exhibit a target conversational style
